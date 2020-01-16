@@ -6,5 +6,5 @@ Dependency Limited and Conflict Free C++[1]:
 4. Always write your own code where performance and maintenance is critical.  
 
 
-Ref[1]: H. Lipschitz, https://hiltmon.com/blog/2016/03/25/dependency-limited-and-conflict-free-c-plus-plus/  
+[1]: H. Lipschitz, https://hiltmon.com/blog/2016/03/25/dependency-limited-and-conflict-free-c-plus-plus/  
 Accessed: 1/16/2020
